@@ -1,0 +1,109 @@
+body {
+    padding: 10px;
+    background-color: #f3f2f1;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #edebe9;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.tab-link {
+    background-color: inherit;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 10px 15px;
+    transition: 0.3s;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tab-link:hover {
+    background-color: #ddd;
+}
+
+.tab-link.active {
+    border-bottom: 3px solid #0078d4;
+    color: #0078d4;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeEffect 0.5s;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.ms-TextField {
+    margin-bottom: 15px;
+}
+
+.ms-Dropdown {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 8px;
+    border: 1px solid #605e5c;
+}
+
+.options {
+    margin: 15px 0;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.case-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.case-btn {
+    text-align: left;
+    height: auto;
+    padding: 10px;
+    border: 1px solid #ccd1d6;
+    background: #fff;
+}
+
+.case-btn:hover {
+    background-color: #f3f2f1;
+}
+
+.case-btn.selected {
+    border-color: #0078d4;
+    background-color: #eff6fc;
+}
+
+#status-display {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: 10px;
+}

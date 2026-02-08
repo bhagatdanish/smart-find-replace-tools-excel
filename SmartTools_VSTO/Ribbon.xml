@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="OnRibbonLoad">
+  <ribbon>
+    <tabs>
+      <tab id="SmartToolsTab" label="Smart Tools">
+        <group id="ToolsGroup" label="Productivity">
+          <button id="btnTaskPane" label="Open Task Pane" 
+                  imageMso="FileProperties" size="large" 
+                  onAction="OnTaskPaneButtonClick" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>

@@ -1,0 +1,37 @@
+REGEDIT4
+
+[HKEY_CLASSES_ROOT\SmartTools.ExcelAddIn]
+@="SmartTools.SmartToolsAddIn"
+
+[HKEY_CLASSES_ROOT\SmartTools.ExcelAddIn\CLSID]
+@="{6F863920-7F21-4D4A-9E12-32B0A3C26123}"
+
+[HKEY_CLASSES_ROOT\CLSID\{6F863920-7F21-4D4A-9E12-32B0A3C26123}]
+@="SmartTools.SmartToolsAddIn"
+
+[HKEY_CLASSES_ROOT\CLSID\{6F863920-7F21-4D4A-9E12-32B0A3C26123}\InprocServer32]
+@="mscoree.dll"
+"ThreadingModel"="Both"
+"Class"="SmartTools.SmartToolsAddIn"
+"Assembly"="SmartTools_Vanilla, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+"RuntimeVersion"="v4.0.30319"
+
+[HKEY_CLASSES_ROOT\CLSID\{6F863920-7F21-4D4A-9E12-32B0A3C26123}\InprocServer32\0.0.0.0]
+"Class"="SmartTools.SmartToolsAddIn"
+"Assembly"="SmartTools_Vanilla, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+"RuntimeVersion"="v4.0.30319"
+
+[HKEY_CLASSES_ROOT\CLSID\{6F863920-7F21-4D4A-9E12-32B0A3C26123}\ProgId]
+@="SmartTools.ExcelAddIn"
+
+[HKEY_CLASSES_ROOT\CLSID\{6F863920-7F21-4D4A-9E12-32B0A3C26123}\Implemented Categories\{62C8FE65-4EBB-45E7-B440-6E39B2CDBF29}]
+
+[HKEY_CLASSES_ROOT\Record\{CC09B4D6-C26A-3129-8EC9-147BAC4F7DE0}\0.0.0.0]
+"Class"="SmartTools.ext_ConnectMode"
+"Assembly"="SmartTools_Vanilla, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+"RuntimeVersion"="v4.0.30319"
+
+[HKEY_CLASSES_ROOT\Record\{1D7E9FF3-A3B7-36CF-9C3D-DA136AC40121}\0.0.0.0]
+"Class"="SmartTools.ext_DisconnectMode"
+"Assembly"="SmartTools_Vanilla, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+"RuntimeVersion"="v4.0.30319"

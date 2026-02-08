@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Tools</title>
+    <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js" type="text/javascript"></script>
+    <link rel="stylesheet"
+        href="https://static2.sharepointonline.com/files/fabric/office-ui-fabric-core/11.0.0/css/fabric.min.css" />
+    <link rel="stylesheet" href="taskpane.css" />
+</head>
+
+<body class="ms-font-m ms-welcome ms-Fabric">
+    <header class="ms-welcome__header ms-bgColor-neutralLighter">
+        <h1 class="ms-font-xxl ms-fontWeight-semibold ms-fontColor-neutralPrimary">Smart Tools</h1>
+    </header>
+    <main id="app-body" class="ms-welcome__main">
+        <div class="tabs">
+            <button class="tab-link active" onclick="openTab(event, 'FindReplace')">Find & Replace</button>
+            <button class="tab-link" onclick="openTab(event, 'CaseChange')">Case Change</button>
+        </div>
+
+        <!-- Find & Replace Section -->
+        <div id="FindReplace" class="tab-content active">
+            <div class="ms-TextField">
+                <label class="ms-Label">Find What:</label>
+                <input id="find-box" class="ms-TextField-field" type="text" placeholder="Text to find...">
+            </div>
+            <div class="ms-TextField">
+                <label class="ms-Label">Replace With:</label>
+                <input id="replace-box" class="ms-TextField-field" type="text" placeholder="Replacement text...">
+            </div>
+            <div class="options">
+                <label class="ms-Label">Scope:</label>
+                <select id="search-scope" class="ms-Dropdown">
+                    <option value="selection">Selection</option>
+                    <option value="worksheet">Entire Worksheet</option>
+                    <option value="workbook">Entire Workbook</option>
+                </select>
+                <label class="ms-CheckBox">
+                    <input type="checkbox" id="regex-option">
+                    <span class="ms-CheckBox-label">Use Regex</span>
+                </label>
+                <label class="ms-CheckBox">
+                    <input type="checkbox" id="match-case">
+                    <span class="ms-CheckBox-label">Match Case</span>
+                </label>
+            </div>
+            <div class="actions">
+                <button id="preview-btn" class="ms-Button ms-Button--compound">
+                    <span class="ms-Button-label">Preview</span>
+                </button>
+                <button id="replace-btn" class="ms-Button ms-Button--primary">
+                    <span class="ms-Button-label">Replace All</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Case Change Section -->
+        <div id="CaseChange" class="tab-content">
+            <div class="case-options">
+                <button class="ms-Button case-btn" data-case="upper">UPPER CASE</button>
+                <button class="ms-Button case-btn" data-case="lower">lower case</button>
+                <button class="ms-Button case-btn" data-case="proper">Proper Case</button>
+                <button class="ms-Button case-btn" data-case="sentence">Sentence case</button>
+                <button class="ms-Button case-btn" data-case="toggle">tOGGLE cASE</button>
+                <button class="ms-Button case-btn" data-case="trim">Remove Extra Spaces</button>
+            </div>
+            <div class="actions">
+                <button id="apply-case-btn" class="ms-Button ms-Button--primary">
+                    <span class="ms-Button-label">Apply to Selection</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="status-display" class="ms-MessageBar ms-MessageBar--info" style="display:none;">
+            <div class="ms-MessageBar-content">
+                <div class="ms-MessageBar-text" id="status-text"></div>
+            </div>
+        </div>
+    </main>
+    <script src="taskpane.js"></script>
+</body>
+
+</html>

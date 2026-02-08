@@ -1,0 +1,31 @@
+{
+  "name": "adil",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development",
+    "start": "office-addin-debugging start manifest.xml",
+    "stop": "office-addin-debugging stop manifest.xml",
+    "validate": "office-addin-manifest validate manifest.xml"
+  },
+  "dependencies": {
+    "core-js": "^3.30.0",
+    "regenerator-runtime": "^0.13.11"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.320",
+    "file-loader": "^6.2.0",
+    "html-loader": "^4.2.0",
+    "html-webpack-plugin": "^5.5.1",
+    "office-addin-debugging": "^4.6.14",
+    "office-addin-dev-certs": "^1.11.4",
+    "office-addin-manifest": "^1.11.13",
+    "ts-loader": "^9.4.2",
+    "typescript": "^5.0.4",
+    "webpack": "^5.79.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.13.3"
+  }
+}
